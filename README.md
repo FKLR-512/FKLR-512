@@ -39,7 +39,7 @@
         <tr> <div align="center"> 𝒹𝓃𝒾
         <tr><td>  <div align="center"> 𝚝𝚛𝚘𝚕𝚕, 𝚌𝚛𝚒𝚖𝚒𝚗𝚊𝚕 𝚑𝚞𝚖𝚘𝚛, <br>
         𝚝𝚒𝚝𝚜 𝚘𝚗 𝚙𝚘𝚗𝚒𝚎𝚜, 𝚑𝚊𝚒𝚛𝚎𝚍<br>
-        𝚏𝚞𝚛𝚛𝚒𝚎𝚜, 𝚌𝚕𝚒𝚚𝚞𝚎
+        𝚏𝚞𝚛𝚛𝚒𝚎𝚜, toxic
       </table>
     </td>
     <td align="center" valign="middle">
