@@ -15,10 +15,9 @@
 
 
 𝚌𝚊𝚕𝚕 𝚖𝚎 𝚟𝚊𝚕𝚎𝚗, 𝚎𝚕𝚜𝚝𝚎𝚛 𝚘𝚛 𝚏𝚊𝚕𝚔𝚎<br>
-(𝚜𝚑𝚞𝚒𝚌𝚑𝚒 𝚏𝚘𝚛 𝚌𝚕𝚘𝚜𝚎 𝚏𝚛𝚒𝚎𝚗𝚍𝚜)<br>
 ⸻❤︎　　　　　　　　𝚘𝚗𝚕𝚢 𝚏𝚎𝚖 𝚙𝚛𝚗𝚜 𓂃 𝟸𝟶𝚢𝚘　　　　　　　　❤︎⸻<br>
 𝚕𝚎𝚜𝚋𝚒𝚊𝚗 & 𝚊𝚛𝚘𝚊𝚌𝚎 <br> 
-𝚙𝚝 + 𝚎𝚗 + 𝚎𝚜𝚙 (𝚖𝚒𝚍)<br>
+𝚙𝚝 + 𝚎𝚗 + 𝚎𝚜𝚙 (𝚊 𝚕𝚒𝚝𝚝𝚕𝚎)<br>
 <img width="35" height="35" alt="1410163644897165363" src="https://github.com/user-attachments/assets/eef2db14-e4ab-4537-90d5-4325b9f942b2" />
   <br>
 <div align="center"> <img width="552" height="48" alt="image" src="https://github.com/user-attachments/assets/77e49501-6c1b-45a1-8996-27342e76b04d" />
@@ -37,7 +36,7 @@
         <tr> <div align="center"> 𝒹𝓃𝒾
         <tr><td>  <div align="center"> 𝚝𝚛𝚘𝚕𝚕, 𝚌𝚛𝚒𝚖𝚒𝚗𝚊𝚕 𝚑𝚞𝚖𝚘𝚛, <br>
         𝚝𝚒𝚝𝚜 𝚘𝚗 𝚙𝚘𝚗𝚒𝚎𝚜, 𝚑𝚊𝚒𝚛𝚎𝚍<br>
-        𝚏𝚞𝚛𝚛𝚒𝚎𝚜, 𝚌𝚕𝚒𝚚𝚞𝚎, -𝟷𝟹
+        𝚏𝚞𝚛𝚛𝚒𝚎𝚜, 𝚌𝚕𝚒𝚚𝚞𝚎
       </table>
     </td>
     <td align="center" valign="middle">
@@ -45,3 +44,19 @@
     </td>
   </tr>
 </table>
+          
+<br>
+
+<div align="center">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=y4w7npuvql0j68gj8jxwo5nqi&cover_image=true&theme=novatorem&show_offline=true&background_color=4b809b&bar_color=f3ece6">
+</div>
+<div align="center"> ❤︎　　　　
+<br>
+<img width="30" height="30" alt="1558226127535874129" src="https://github.com/user-attachments/assets/8d99c0ef-e3f7-419b-9382-05fff187d53b" /> 𝚋𝚘𝚘𝚙 𝚝𝚘 𝚒𝚗𝚝𝚎𝚛𝚊𝚌𝚝 𝚒𝚏 𝚖𝚞𝚝𝚞𝚊𝚕 𝚏𝚊𝚗𝚍𝚘𝚖𝚜<br>
+<br>
+
+𝚢𝚘𝚞𝚛 𝚝𝚞𝚛𝚗 𝚝𝚘 𝚍𝚒𝚎, 𝚞𝚖𝚊𝚖𝚞𝚜𝚞𝚖𝚎, 𝚑𝚘𝚗𝚔𝚊𝚒 𝚜𝚝𝚊𝚛 𝚛𝚊𝚒𝚕, 𝚣𝚎𝚗𝚘 𝚛𝚎𝚖𝚊𝚔𝚎, 𝚜𝚊𝚒𝚑𝚊𝚝𝚎 𝚜𝚝𝚊𝚝𝚒𝚘𝚗, 𝚍𝚊𝚗𝚐𝚊𝚗𝚛𝚘𝚗𝚙𝚊, 𝚛𝚎𝚟𝚎𝚛𝚜𝚎𝟷𝟿𝟿𝟿, 𝚜𝚑𝚝𝚍𝚗, 𝚗𝚜𝚘, 𝚜𝚔𝚢 𝚌𝚘𝚝𝚕, 𝚋𝚊𝚗𝚍𝚘𝚛𝚒, 𝚖𝚘𝚛𝚎+ 
+
+<br>
+
+<div align="center"> <img src="https://i.postimg.cc/XJGy6K1B/IMG_1392.png" width="500" height="50">
