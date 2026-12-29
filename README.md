@@ -35,12 +35,10 @@
 𝘁𝗶𝘁𝘀 𝗼𝗻 𝗽𝗼𝗻𝗶𝗲𝘀, [𝘁𝗵𝗶𝘀 𝘁𝘆𝗽𝗲 𝗼𝗳 𝘀𝗸𝗶𝗻](https://br.pinterest.com/pin/891009107546258684/)..., [𝗮𝗻𝗱 𝘁𝗵𝗶𝘀](https://br.pinterest.com/pin/1094515515705305236/).
 
 <br>
-<br>
-<br>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=y4w7npuvql0j68gj8jxwo5nqi&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=f44850&bar_color_cover=true" width="350">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=y4w7npuvql0j68gj8jxwo5nqi&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=f44850&bar_color_cover=true" width="280">
   </a>
 </p>
 
