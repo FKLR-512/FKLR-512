@@ -17,7 +17,7 @@
   <div>
 
 <div>
-  <img src="https://github.com/user-attachments/assets/0b669c90-c341-42c4-b7b1-111a786715fc" width="230" align="left">
+  <img src="https://github.com/user-attachments/assets/0b669c90-c341-42c4-b7b1-111a786715fc" width="210" align="left">
 
 <br>
 <br>
@@ -38,7 +38,7 @@
 
 <p align="left">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=y4w7npuvql0j68gj8jxwo5nqi&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=f44850&bar_color_cover=true" width="240">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=y4w7npuvql0j68gj8jxwo5nqi&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=f44850&bar_color_cover=true" width="260">
   </a>
 </p>
 
