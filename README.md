@@ -8,13 +8,13 @@
 　<img src="https://github.com/user-attachments/assets/77c6c0a7-9048-46bd-8edf-b95f2204144e" width="100" style="margin-top: -60px;">
 　<img src="https://github.com/user-attachments/assets/1a9f7200-f9a0-4576-9028-5dafb88ee074" width="70" />
                 <br>
-<details>
-<summary><b>𝖼𝗅𝗂𝖼𝗄</b></summary>
   
+<details>
+  <summary align="center">♡ 𝗰𝗹𝗶𝗰𝗸</summary>
 
-</details>
+  <div align="left">
 
-</div>
+  <div>
 
 <div>
   <img src="https://github.com/user-attachments/assets/5b959095-7d56-41e7-b6b6-f3925379ec1a" width="300" align="left">
@@ -48,3 +48,5 @@
 <br>
 <br>
 𝗹𝗶𝗻𝗸 𝗰𝗹𝗶𝗰𝗸, 𝗶𝗻𝗱𝗶𝗲 𝗴𝗮𝗺𝗲, 𝘃𝗶𝘀𝘂𝗮𝗹 𝗻𝗼𝘃𝗲𝗹𝘀, 𝗵𝘀𝗿, 𝗿𝗲𝘃𝗲𝗿𝘀𝗲𝟭𝟵𝟵𝟵, 𝘆𝘁𝘁𝗱, 𝗱𝗮𝗻𝗴𝗮𝗻𝗿𝗼𝗻𝗽𝗮, 𝗷𝗽𝗼𝗽, 𝗿𝗵𝘆𝘁𝗵𝗺 𝗴𝗮𝗺𝗲𝘀, 𝘀𝗵𝘁𝗱𝗻, 𝗻𝘀𝗼, 𝘇𝗲𝗻𝗼 𝗿𝗲𝗺𝗮𝗸𝗲, 𝘁𝘄𝗶𝘀𝘁𝗲𝗱 𝘄𝗼𝗻𝗱𝗲𝗿𝗹𝗮𝗻𝗱, 𝗶𝗱𝘃, 𝘀𝗸𝘆 𝗰𝗼𝘁𝗹, 𝘂𝗺𝗮𝗺𝘂𝘀𝘂𝗺𝗲, 𝗺𝗼𝗿𝗲+
+
+</details>
