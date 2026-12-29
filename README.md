@@ -17,7 +17,7 @@
   <div>
 
 <div>
-  <img src="https://github.com/user-attachments/assets/0b669c90-c341-42c4-b7b1-111a786715fc" width="260" align="left">
+  <img src="https://github.com/user-attachments/assets/0b669c90-c341-42c4-b7b1-111a786715fc" width="230" align="left">
 
 <br>
 <br>
