@@ -10,7 +10,7 @@
                 <br>
   
 <details>
-  <summary align="center">♡ 𝗰𝗹𝗶𝗰𝗸</summary>
+  <summary align="center">𝗰𝗹𝗶𝗰𝗸</summary>
 
   <div align="left">
 
