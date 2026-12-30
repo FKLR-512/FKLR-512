@@ -50,7 +50,9 @@
 𝗹𝗶𝗻𝗸 𝗰𝗹𝗶𝗰𝗸, 𝗶𝗻𝗱𝗶𝗲 𝗴𝗮𝗺𝗲𝘀, 𝘃𝗶𝘀𝘂𝗮𝗹 𝗻𝗼𝘃𝗲𝗹𝘀, 𝗵𝘀𝗿, 𝗿𝗲𝘃𝗲𝗿𝘀𝗲𝟭𝟵𝟵𝟵, 𝘆𝘁𝘁𝗱, 𝗱𝗮𝗻𝗴𝗮𝗻𝗿𝗼𝗻𝗽𝗮, 𝗷𝗽𝗼𝗽, 𝗿𝗵𝘆𝘁𝗵𝗺 𝗴𝗮𝗺𝗲𝘀, 𝘀𝗵𝘁𝗱𝗻, 𝗻𝘀𝗼, 𝘇𝗲𝗻𝗼 𝗿𝗲𝗺𝗮𝗸𝗲, 𝘁𝘄𝗶𝘀𝘁𝗲𝗱 𝘄𝗼𝗻𝗱𝗲𝗿𝗹𝗮𝗻𝗱, 𝗶𝗱𝘃, 𝘀𝗸𝘆 𝗰𝗼𝘁𝗹, 𝘂𝗺𝗮𝗺𝘂𝘀𝘂𝗺𝗲, 𝗺𝗼𝗿𝗲+
 
 <div align="center">
-   <img src="https://github.com/user-attachments/assets/d33722cc-77ad-49fb-aeb7-bf3b7ed10534" width="90" align="center">
+   <img src="https://github.com/user-attachments/assets/d33722cc-77ad-49fb-aeb7-bf3b7ed10534" width="90" align="center"><br>
+  <br>
+  𝑠𝑜𝑚𝑒 𝑎𝑟𝑡𝑠 𝑏𝑦: 𝑙𝑜𝑤𝑤𝑜_𝑠𝑢𝑙𝑢𝑙 𝑜𝑛 𝑋
 </div>
 </div>
 </details>
